@@ -1,0 +1,30 @@
+{
+  "name": "supabase-anthropic-chat",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/groq": "^4.0.28",
+    "@anthropic-ai/sdk": "^0.116.0",
+    "@huggingface/inference": "^4.13.25",
+    "@supabase/supabase-js": "^2.112.3",
+    "ai": "^7.0.62",
+    "dotenv": "^17.4.2",
+    "next": "14.2.5",
+    "openai": "^7.4.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.5",
+    "tsx": "^4.23.12",
+    "typescript": "^5.7.0"
+  }
+}
